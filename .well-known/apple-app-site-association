@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["Z45XK93SQY.com.rabieman.tabumap"],
+        "components": [
+          { "/": "/tabumap-site/app/*", "comment": "TabuMap shared parcel links" },
+          { "/": "/tabumap-site/app", "comment": "TabuMap app link without a parcel" }
+        ]
+      }
+    ]
+  }
+}
