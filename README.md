@@ -1,0 +1,9 @@
+# RabieMan.github.io
+
+אתר הבית של RabieMan Labs עבר ב-4.12.2026 ל-https://rabiemanlabs.com (ריפו `rabiemanlabs-site`).
+
+- `index.html` ו-`accessibility.html` הם דפי הפניה לכתובות החדשות (שומרים `?lang` ו-`#`).
+- **לא לגעת ב-`.well-known/`**: `assetlinks.json` ו-`apple-app-site-association` פותחים קישורי TabuMap באפליקציה. שומר הלילה ב-RabieMan-Index מתריע אם הם מפסיקים לענות ישירות.
+- **לא לחבר לריפו הזה דומיין**: דומיין כאן מעביר להפניה גם את `rabieman.github.io/<app>-site/` ואת `.well-known`, ו-TabuMap 1.1.0 טוענת משם נתונים.
+- `robots.txt` ו-`sitemap.xml` חלים גם על אתרי האפליקציות שעדיין בכתובות `rabieman.github.io/<app>-site/`.
+- `fonts/` ו-`img/` נשארים, כי קישורי שיתוף ישנים מצביעים עליהם.
